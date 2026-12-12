@@ -6,6 +6,8 @@
 
 Wondering how to "[insert something crypto & nodejs related]"? Welcome to a loose collection of node.js examples and demos in the world of algo trading (especially cryptocurrencies).
 
+[Chain.Love](https://chain.love/) is an open-source directory for discovering and comparing RPC providers, indexers, explorers, bridges, wallets and other Web3 infrastructure services across networks.
+
 What kind of examples?
 
 - Working with crypto exchange REST APIs
