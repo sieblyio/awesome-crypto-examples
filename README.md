@@ -14,6 +14,23 @@ What kind of examples?
 
 Note: these are not meant to suggest best practices. These are purely demonstrations for one (or more) way(s) for doing various things.
 
+## Supported exchanges
+
+Examples in `src/exchanges/` cover all 10 active [Siebly](https://siebly.com) Node.js, JavaScript and TypeScript exchange SDKs (full documentation at [docs.siebly.com](https://docs.siebly.com/)):
+
+- [Hyperliquid](./src/exchanges/hyperliquid) ([`@siebly/hyperliquid-api`](https://github.com/sieblyio/hyperliquid-api) / [docs](https://docs.siebly.com/hyperliquid/))
+- [Binance](./src/exchanges/binance) ([`binance`](https://github.com/sieblyio/binance) / [docs](https://docs.siebly.com/binance/))
+- [Bybit](./src/exchanges/bybit) ([`bybit-api`](https://github.com/sieblyio/bybit-api) / [docs](https://docs.siebly.com/bybit/))
+- [OKX](./src/exchanges/okx) ([`okx-api`](https://github.com/sieblyio/okx-api) / [docs](https://docs.siebly.com/okx/))
+- [Bitget](./src/exchanges/bitget) ([`bitget-api`](https://github.com/sieblyio/bitget-api) / [docs](https://docs.siebly.com/bitget/))
+- [KuCoin](./src/exchanges/kucoin) ([`kucoin-api`](https://github.com/sieblyio/kucoin-api) / [docs](https://docs.siebly.com/kucoin/))
+- [Gate.io](./src/exchanges/gateio) ([`gateio-api`](https://github.com/sieblyio/gateio-api) / [docs](https://docs.siebly.com/gateio/))
+- [Coinbase](./src/exchanges/coinbase) ([`coinbase-api`](https://github.com/sieblyio/coinbase-api) / [docs](https://docs.siebly.com/coinbase/))
+- [Kraken](./src/exchanges/kraken) ([`@siebly/kraken-api`](https://github.com/sieblyio/kraken-api) / [docs](https://docs.siebly.com/kraken/))
+- [HTX](./src/exchanges/htx) ([`@siebly/htx-api`](https://github.com/sieblyio/htx-api) / [docs](https://docs.siebly.com/htx/))
+
+When using API keys for private examples, always set strict IP whitelists and grant only the minimum permissions needed for the required capabilities.
+
 ## Getting started
 
 All examples are in node.js and/or typescript.

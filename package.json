@@ -8,13 +8,18 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "eslint -c .eslintrc.js",
     "build": "tsc"
-    
   },
   "dependencies": {
+    "@siebly/htx-api": "^1.1.0",
+    "@siebly/hyperliquid-api": "^1.1.0",
+    "@siebly/kraken-api": "^1.2.0",
     "accountstate": "^0.0.19",
     "binance": "^2.9.4",
     "bitget-api": "^2.0.4",
     "bybit-api": "^3.9.0",
+    "coinbase-api": "^1.4.0",
+    "gateio-api": "^1.7.0",
+    "kucoin-api": "^2.7.0",
     "okx-api": "^1.0.3",
     "orderbooks": "^1.1.3"
   },
